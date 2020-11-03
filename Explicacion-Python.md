@@ -6,7 +6,8 @@
 Python es un lenguaje de programación interpretado* cuya filosofía hace hincapié en la legibilidad de su código. Este lenguaje es multiparadigma* ya que soporta programación orientada a objetos, programación imperativa* y en menor medida programación funcional*. Es un lenguaje interpretado* con tipado dinámico*, fuertemente tipado* y multiplataforma.
 Es administrado por la [Python Software fundation](https://es.wikipedia.org/wiki/Python_Software_Foundation) y licencia de código abierto.
 
-## 
+## Porque usarlo
+
 
 ## Glosario
 * Lenguaje de programación interpretado: utiliza un interpretador en lugar de un compilador para analizar y ejecutar el código, esto permite que el mismo código fuente sea el ejecutable.
