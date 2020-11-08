@@ -7,6 +7,8 @@ Python es un lenguaje de programación interpretado* cuya filosofía hace hincap
 Es administrado por la [Python Software fundation](https://es.wikipedia.org/wiki/Python_Software_Foundation) y licencia de código abierto.
 
 ## Porque usarlo
+Los beneficios que plantea el uso de Python como lenguaje de programación son muchos, es de código abierto, es fácil empezar a trabajar con el basta con descargar el interprete de Python y generar un archivo con extensión .py , escribir unas líneas de código y listo ya se tiene un programa en Python.
+También es mucho mas fácil programación ya que no es necesario declarar los tipos de variables y la sintaxis parece prácticamente hablada, sin mencionar que es multiplataforma por lo que con este lenguaje se puede programar desde una aplicación de consola, pasando por una aplicación web hasta la inteligencia artificial y el apoyo de la comunidad han que Python aumente en popularidad día a día.
 
 
 ## Glosario
